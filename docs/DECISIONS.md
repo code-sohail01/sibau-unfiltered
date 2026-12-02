@@ -44,13 +44,13 @@ These are documented proposals for the agreed scope, not evidence of implementat
 
 ## Open decisions (not yet resolved)
 
-| ID | Needed by | Question |
-| --- | --- | --- |
+| ID    | Needed by    | Question                                                                                                       |
+| ----- | ------------ | -------------------------------------------------------------------------------------------------------------- |
 | OD-01 | Sprint 03/05 | Which current official fee schedule, campus, program, and academic year are authoritative when pages conflict? |
-| OD-02 | Sprint 06/07 | What currency, shipping, taxes, fulfilment, cancellation, and refund language should simulated orders use? |
-| OD-03 | Sprint 08 | Is a public CMS ID grammar documented, or must the estimator use a clearly labelled hypothetical format? |
-| OD-04 | Sprint 09/10 | What report retention period and certificate storage/export strategy meet privacy goals? |
-| OD-05 | Sprint 04/10 | How are initial administrators provisioned and audited without exposing a signup role switch? |
+| OD-02 | Sprint 06/07 | What currency, shipping, taxes, fulfilment, cancellation, and refund language should simulated orders use?     |
+| OD-03 | Sprint 08    | Is a public CMS ID grammar documented, or must the estimator use a clearly labelled hypothetical format?       |
+| OD-04 | Sprint 09/10 | What report retention period and certificate storage/export strategy meet privacy goals?                       |
+| OD-05 | Sprint 04/10 | How are initial administrators provisioned and audited without exposing a signup role switch?                  |
 
 ## ADR-006 — Node 24 and foundation build pipeline
 
@@ -67,3 +67,27 @@ These are documented proposals for the agreed scope, not evidence of implementat
 - **Decision:** Sprint 08 will support searchable synthetic demo records, private opt-in profiles, semester estimation only from verified ID rules (or a clearly labelled limited heuristic), and authenticated access to personal reports. No real student records or raw CMS IDs are imported.
 - **Alternatives:** Public real-student lookup; rejected for privacy. Removing lookup; rejected because it is required.
 - **Consequences:** Add FR-19 and future owner-isolation tests; coordinate with Sprint 04 Auth/RLS before private lookup.
+
+## ADR-008 — Independent institutional visual language
+
+- **Date/status:** 2026-12-02 · Accepted for Sprint 02 implementation.
+- **Context:** The official site uses a deep-blue institutional masthead, utility links, conventional navigation, a large photographic banner, editorial content grids, and a blue footer. A parody should be recognisable without impersonation or unlicensed assets.
+- **Decision:** Build an original ledger/book mark, rust and coral accents, fictional generated campus imagery, serif editorial headlines, prominent affiliation disclaimer, and native keyboard-operable disclosure menus. Preview routes clearly state their unimplemented status.
+- **Alternatives:** Copy official marks/assets or use a generic dashboard layout; rejected for permission and product-fit reasons.
+- **Consequences:** Visual resemblance is structural rather than pixel-identical. See `DESIGN_REFERENCE.md` for observations and asset provenance.
+
+## ADR-009 — Owner CMS rule documented, implementation deferred
+
+- **Date/status:** 2026-12-02 · Accepted for future Sprint 08 design, not implemented.
+- **Context:** The owner provided `XXX-YY-XXXX`, Fall enrollment year semantics, and a semester formula. The owner-described source dataset is Excel; reported aggregates have not been independently validated.
+- **Decision:** Document the owner rule as unverified by a public source, use configurable academic year/term, reject impossible intake dates, allow manual correction and pathway exceptions, and use a verified mapping or explicit degree because prefixes can be ambiguous. Exclude the real spreadsheet and gender inference.
+- **Alternatives:** Derive names/gender/programs from real records or infer term solely from current month; rejected for privacy and accuracy.
+- **Consequences:** Sprint 08 needs bounded year interpretation, exception tests, synthetic demos, private consent/access, and no raw-ID AI payloads.
+
+## ADR-010 — Owner-authorized authentic campus photography
+
+- **Date/status:** 2026-12-02 · Accepted at final Sprint 02 owner design checkpoint; supersedes only ADR-008's generated-photo choice.
+- **Context:** The owner confirmed permission to use authentic publicly available Sukkur IBA University campus photographs and asked to replace the generated fictional photographs. The homepage and official gallery expose direct source URLs.
+- **Decision:** Use the official homepage building photograph and official gallery library photograph as optimized, locally served WebP assets. Attribute both at point of use and document source URLs, retrieval date, source hashes, and owner-confirmed permission. Preserve the original parody mark, affiliation notice, copy labels, routes, and health semantics.
+- **Alternatives:** Retain generated photos; rejected because they do not meet the owner checkpoint. Hotlink the originals; rejected for performance and availability. Copy the official crest; outside the granted photo scope and unnecessary.
+- **Consequences:** The visual identity now includes recognisable real campus photography, while the website remains an independent parody. The owner's permission is recorded as project authorization; no general public image licence is claimed. Photo changes require screenshot and browser regression review.

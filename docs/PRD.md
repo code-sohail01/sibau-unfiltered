@@ -25,15 +25,15 @@ The design should evoke an institutional site through layout, hierarchy, navigat
 
 ## Product areas
 
-| Area | Intended experience |
-| --- | --- |
-| Home | Institutional-style navigation, satirical announcements, source links, unmistakable unofficial label |
-| Academics | Public degree information and dated, cited fee data |
-| Calculator | Financial damage estimate with explicit inputs, assumptions, exclusions, and source year |
+| Area           | Intended experience                                                                                                                                                                                                                           |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home           | Institutional-style navigation, satirical announcements, source links, unmistakable unofficial label                                                                                                                                          |
+| Academics      | Public degree information and dated, cited fee data                                                                                                                                                                                           |
+| Calculator     | Financial damage estimate with explicit inputs, assumptions, exclusions, and source year                                                                                                                                                      |
 | Student humour | Future lookup of searchable synthetic demo records and private opt-in profiles, optional CMS-format parsing and verified-rule semester estimate, fictional suffering metrics, authenticated private report, certificate, shareable roast card |
-| AI | Gemini-generated roast from a safe, non-identifying prompt with output review and fallback error state |
-| Store | Humorous products, inventory, cart, simulated checkout, persistent orders, dashboard and history |
-| Admin | Protected product and inventory CRUD plus order oversight |
+| AI             | Gemini-generated roast from a safe, non-identifying prompt with output review and fallback error state                                                                                                                                        |
+| Store          | Humorous products, inventory, cart, simulated checkout, persistent orders, dashboard and history                                                                                                                                              |
+| Admin          | Protected product and inventory CRUD plus order oversight                                                                                                                                                                                     |
 
 ## Key journeys
 

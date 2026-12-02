@@ -14,16 +14,16 @@ Establish a reviewable product/engineering baseline and audit the empty reposito
 
 ## Environment snapshot
 
-| Item | Observed value |
-| --- | --- |
-| OS / architecture | macOS, Darwin 25.1.0, arm64 |
-| Node.js | v25.9.0 |
-| npm | 11.12.1 |
-| Git | 2.50.1 (Apple Git-155) |
-| Python | 3.15.2 |
-| Working directory | `/Users/admin/Documents/sibau-unfiltered` |
-| Git status at start | No commits yet on `main`; `origin/main [gone]`; empty working tree |
-| Git remote | `origin` fetch/push: `https://github.com/code-sohail01/sibau-unfiltered.git` |
+| Item                | Observed value                                                               |
+| ------------------- | ---------------------------------------------------------------------------- |
+| OS / architecture   | macOS, Darwin 25.1.0, arm64                                                  |
+| Node.js             | v25.9.0                                                                      |
+| npm                 | 11.12.1                                                                      |
+| Git                 | 2.50.1 (Apple Git-155)                                                       |
+| Python              | 3.15.2                                                                       |
+| Working directory   | `/Users/admin/Documents/sibau-unfiltered`                                    |
+| Git status at start | No commits yet on `main`; `origin/main [gone]`; empty working tree           |
+| Git remote          | `origin` fetch/push: `https://github.com/code-sohail01/sibau-unfiltered.git` |
 
 ## Verification
 
